@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Remix: تيك داون - تحميل مقاطع تيك توك",
+  "description": "حمّل مقاطع التيك توك المفضلة لديك بدون علامة مائية وبدقة عالية ومجاناً بضغطة زر واحدة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

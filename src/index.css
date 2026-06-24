@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Cairo", "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* Custom CSS utilities for rtl direction, smooth transitions, and premium aesthetic */
+body {
+  font-family: var(--font-sans);
+  background-color: #09090b;
+  color: #ffffff;
+  direction: rtl; /* Set default text direction to Right-to-Left for Arabic app */
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #09090b;
+  border-left: 2px solid #ffffff;
+}
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border: 2px solid #ffffff;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #faec15;
+}
+
